@@ -1,23 +1,13 @@
 # c25-agent-core
 
-- package.json
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- .vscode/launch.json
-- .vscode/settings.json
-- backend/index.js
-- backend/package.json
-- backend/config/config.js
-- backend/middleware/auth.js
-- backend/middleware/errorHandler.js
-- backend/routes/arxiv.js
-- backend/routes/authentication.js
-- backend/routes/graphql.js
-- backend/routes/payment.js
-- backend/routes/search.js
-- backend/routes/upload.js
-- backend/routes/weather.js
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
-- tests/test.sh
+**Sovereign AIOS Node** • `FacePrintPay/c25-agent-core` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_1_AGENT_SWARM` — Autonomous planetary agent & multi-agent orchestration node.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=c25-agent-core&repo=FacePrintPay/c25-agent-core)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=c25-agent-core&repo=FacePrintPay/c25-agent-core)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/c25-agent-core_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (36 Files)
+`{"HTML": 4, "JS": 11, "SQL": 1, "Shell": 2}`
